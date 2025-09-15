@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurant Délices</title>
+  <style>
+    /* --- STYLES GÉNÉRAUX --- */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fafafa;
+      color: #333;
+    }
+
+    header {
+      background: #b22222;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 14px 20px;
+      display: block;
+    }
+
+    nav a:hover {
+      background: #b22222;
+    }
+
+    section {
+      padding: 40px;
+      text-align: center;
+    }
+
+    .hero {
+      background: url('images/restaurant.jpg') no-repeat center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+      font-size: 2rem;
+    }
+
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+      padding: 20px;
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+    }
+
+    footer {
+      background: #ac0909;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    button {
+      background: #b22222;
+      border: none;
+      padding: 10px 20px;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .card img {
+  width: 100%;
+  height: 200px;   /* tu peux changer à 250px si tu veux plus grand */
+  object-fit: cover; /* ajuste l’image sans la déformer */
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+    button:hover {
+      background: #8b1a1a;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+     <img src="images\logo.png" alt="Logo Restaurant" 
+       style="width:80px; height:80px; border-radius:50%; vertical-align:middle; margin-right:10px;">
+  <h1 style="display:inline-block; vertical-align:middle;">🍴 Restaurant Délices</h1>
+  <p>Saveurs africaines & internationales</p>
+    
+  </header>
+
+  <nav>
+    <a href="#accueil">Accueil</a>
+    <a href="#menu">Menu</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+ <section class="hero" id="accueil">
+  <img src="images/logo.png" alt="Logo Restaurant" 
+       style="width:150px; border-radius:50%; margin-bottom:20px;">
+  <h2>Bienvenue chez Restaurant Délices</h2>
+</section
+    <!-- ENTRÉES -->
+<section id="menu">
+  <h2>Entrées</h2>
+  <div class="menu">
+    <div class="card">
+      <img src="images\sallade.png" alt="Salade Fraîcheur">
+      <h3>Salade Fraîcheur</h3>
+      <p>Laitue, tomates, concombre, vinaigrette maison.</p>
+      <p><b>2000 CFA</b></p>
+      <button onclick="commander('Salade Fraîcheur')">Commander</button>
+    </div>
+    <div class="card">
+      <img src="images/pastel.png" alt="Pastels au Thon">
+      <h3>Pastels au Thon</h3>
+      <p>Beignets croustillants farcis au thon épicé.</p>
+      <p><b>1500 CFA</b></p>
+      <button onclick="commander('Pastels au Thon')">Commander</button>
+    </div>
+  </div>
+</section>
+
+<!-- PLATS PRINCIPAUX -->
+<section id="plats">
+  <h2>Plats Principaux</h2>
+  <div class="menu">
+    <div class="card">
+      <img src="images/yassa.png" alt="Yassa Poulet">
+      <h3>Yassa Poulet</h3>
+      <p>Plat traditionnel sénégalais au poulet mariné.</p>
+      <p><b>4000 CFA</b></p>
+      <button onclick="commander('Yassa Poulet')">Commander</button>
+    </div>
+    <div class="card">
+      <img src="images\tieboudieune.png" alt="Thiéboudienne">
+      <h3>Thiéboudienne</h3>
+      <p>Riz au poisson, spécialité sénégalaise.</p>
+      <p><b>4500 CFA</b></p>
+      <button onclick="commander('Thiéboudienne')">Commander</button>
+    </div>
+    <div class="card">
+      <img src="images\poisson.png" alt="Poisson Grillé">
+      <h3>Poisson Grillé</h3>
+      <p>Servi avec riz parfumé et légumes frais.</p>
+      <p><b>5000 CFA</b></p>
+      <button onclick="commander('Poisson Grillé')">Commander</button>
+    </div>
+    <div class="card">
+      <img src="images/pizza.png" alt="Pizza Maison">
+      <h3>Pizza Maison</h3>
+      <p>Pâte faite maison, sauce tomate et fromage.</p>
+      <p><b>3500 CFA</b></p>
+      <button onclick="commander('Pizza Maison')">Commander</button>
+    </div>
+  </div>
+</section>
+
+<!-- DESSERTS -->
+<section id="desserts">
+  <h2>Desserts</h2>
+  <div class="menu">
+    <div class="card">
+      <img src="images/tarte.png" alt="Tarte aux Fruits">
+      <h3>Tarte aux Fruits</h3>
+      <p>Tarte maison garnie de fruits frais de saison.</p>
+      <p><b>2500 CFA</b></p>
+      <button onclick="commander('Tarte aux Fruits')">Commander</button>
+    </div>
+    <div class="card">
+      <img src="images\begnet.png" alt="Beignets sucrés">
+      <h3>Beignets sucrés</h3>
+      <p>Moelleux, saupoudrés de sucre glace.</p>
+      <p><b>1000 CFA</b></p>
+      <button onclick="commander('Beignets sucrés')">Commander</button>
+    </div>
+  </div>
+</section>
+
+<!-- BOISSONS -->
+<section id="boissons">
+  <h2>Boissons</h2>
+  <div class="menu">
+    <div class="card">
+      <img src="images\bisap.png" alt="Bissap">
+      <h3>Bissap</h3>
+      <p>Jus d’hibiscus frais et sucré.</p>
+      <p><b>500 CFA</b></p>
+      <button onclick="commander('Bissap')">Commander</button>
+    </div>
+    <div class="card">
+      <img src="images\gim.png" alt="Gingembre">
+      <h3>Gingembre</h3>
+      <p>Boisson locale épicée et rafraîchissante.</p>
+      <p><b>500 CFA</b></p>
+      <button onclick="commander('Gingembre')">Commander</button>
+    </div>
+    <div class="card">
+      <img src="images\presea.png" alt="Coca-Cola">
+      <h3>Presea</h3>
+      <p>Canette ou bouteille fraîche.</p>
+      <p><b>1000 CFA</b></p>
+      <button onclick="commander('Coca-Cola')">Commander</button>
+    </div>
+  </div>
+</section>
+<section id="panier">
+  <h2>🛒 Votre Panier</h2>
+  <ul id="liste-panier"></ul>
+  <p id="total">Total : 0 CFA</p>
+</section>
+
+
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>📍 Dakar, Sénégal</p>
+    <p>📞 +221 77 000 00 00</p>
+    <p>📧 contact@restaurantdelices.sn</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Restaurant Délices - Tous droits réservés</p>
+  </footer>
+
+  <script>
+    function commander(plat) {
+      alert("Vous avez commandé : " + plat + " ✅");
+    }
+   
+  const panier = [];
+  const prixPlats = {
+    "Salade Fraîcheur": 2000,
+    "Pastels au Thon": 1500,
+    "Yassa Poulet": 4000,
+    "Thiéboudienne": 4500,
+    "Poisson Grillé": 5000,
+    "Pizza Maison": 3500,
+    "Tarte aux Fruits": 2500,
+    "Beignets sucrés": 1000,
+    "Bissap": 500,
+    "Gingembre": 500,
+    "Coca-Cola": 800
+  };
+
+  function commander(plat) {
+    panier.push(plat);
+    alert(plat + " ajouté au panier ✅");
+    afficherPanier();
+  }
+
+  function afficherPanier() {
+    const liste = document.getElementById("liste-panier");
+    const total = document.getElementById("total");
+    liste.innerHTML = ""; // vide la liste avant de remplir
+
+    let somme = 0;
+    panier.forEach(item => {
+      const li = document.createElement("li");
+      li.textContent = item + " - " + prixPlats[item] + " CFA";
+      liste.appendChild(li);
+      somme += prixPlats[item];
+    });
+
+    total.textContent = "Total : " + somme + " CFA";
+  }
+
+
+  </script>
+
+</body>
+</html>
